@@ -21,17 +21,17 @@
   ┃ ┗━ `<aside>` \
   ┝━ `<footer>` \
   ┝━ `<div>`s containing dialogs and forms \
-  ┗━ non-essential and optional `<script>`s \
+  ┗━ non-essential and optional `<script>`s
 
 ### Core CSS structure
 
 `_a-*.css` ━ optional styles, reserved for CSS with breakpoints < 1058px \
 `_b-*.css` ━ core layout styles, by default for viewport widths < 1058px \
-`_c-*.css` ━ optional layout styles\
+`_c-*.css` ━ optional layout styles \
 `_d-*.css` ━ core layout styles, by default for all viewport widths > 1057px \
-`_e-*.css` ━ optional layout styles, reserved for viewport widths > 1057px \
+`_e-*.css` ━ optional layout styles, reserved for viewport widths > 1057px
 
 `_*-1.css` ━ layout styles \
-`_*-2.css` ━ visual styles \
+`_*-2.css` ━ visual styles
 
 
