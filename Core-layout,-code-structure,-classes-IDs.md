@@ -4,9 +4,9 @@
 
 `<html>`\
 ┝━ `<head>`\
-┃ ┝━ `<script>` Inline JS to detect user's mode of input  
+┃ ┝━ `<script>` Javascript to detect user's mode of input. Using [mouse-vs-touch](https://github.com/marko-36/mouse-vs-touch)  
 ┃ ┝━ `<title>`, essential `<meta>`s, `<link>`s to external fonts and CSS  
-┃ ┝━ `<link>`s to core CSS  
+┃ ┝━ `<link>`s to core CSS. Also see [Core CSS structure](#core-css-structure)  
 ┃ ┝━ `<link>`s to optional CSS  
 ┃ ┗━ import of external fonts using `<style>`  
 ┗━ `<body>`  
@@ -22,7 +22,6 @@
   ┝━ `<footer>`  
   ┝━ `<div>`s containing dialogs and forms  
   ┗━ non-essential and optional `<script>`s
-
 
 ### Core CSS structure
 
