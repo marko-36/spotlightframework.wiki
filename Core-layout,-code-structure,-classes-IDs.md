@@ -42,9 +42,15 @@ Purpose of numbers in CSS filenames: \
 `_images.css` ━ styling of default elements using images as background. By default, these are SVG images embedded into CSS tags and can be replaced.
 
 ### Optional CSS for add-ons
+Add-ons are bundles of CSS and/or JS files to be dropped into the core instance to extend it's functions and looks. The following optional styles are available as add-ons, solo, or accompanied by necessary scripts:
 
-`aside.css` - style for adding a sidebar to default layout \
-`collapsible-table.css` \
-`modals.css` \
+`aside.css` for adding a desktop-only sidebar to default layout \
+`collapsible-table.css` for making `<table>`s responsive (1-dimensional) ([https://github.com/marko-36/slfw-collapsible-table](https://github.com/marko-36/slfw-collapsible-table)) \
+`imgonly.css` - visual styling decorative of `<div>`s containing only an image
+`modals.css` - part of add-on enabling use of dialogs \
+`reveal.css` - part of add-on enabling use of dialogs \
+`seo-placeholder.css` for styling elements intended to load after 'Finish' browser event, for performance/UX/SEO reasons \
+`splits.css` allows horizontal division of a container into multiple parts \
+
 
 
