@@ -23,9 +23,11 @@
   ┝━ `<div>`s containing dialogs and forms \
   ┗━ non-essential and optional `<script>`s
 
-## CSS structure
+## CSS logic
 ### Core CSS
+Essential styles are prefixed by underscore (`_`)
 
+Purpose of letters in CSS filenames: \
 `_a-*.css` ━ reserved for optional CSS for viewport widths < 1058px \
 `_b-*.css` ━ reserved for optional CSS for viewport widths < 1058px \
 `_c-*.css` ━ core layout CSS, by default for viewport widths < 1058px \
@@ -33,8 +35,11 @@
 `_e-*.css` ━ reserved for optional CSS for viewport widths > 1057px \
 ...
 
+Purpose of numbers in CSS filenames: \
 `_*-1.css` ━ layout CSS \
 `_*-2.css` ━ styling CSS
+
+`_images.css` ━ styling of default elements using images as background. By default, these are SVG images embedded into CSS tags and can be replaced.
 
 ### Optional CSS for add-ons
 
