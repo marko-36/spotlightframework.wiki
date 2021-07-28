@@ -38,8 +38,8 @@
 
 ### Optional CSS for add-ons
 
-`aside.css`
-`collapsible-table.css`
-`modals.css`
+`aside.css` - style for adding a sidebar to default layout \
+`collapsible-table.css` \
+`modals.css` \
 
 
