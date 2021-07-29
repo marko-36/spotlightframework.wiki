@@ -44,4 +44,6 @@ Purpose of numbers in CSS filenames: \
 ### Optional CSS for add-ons
 Add-ons are bundles of CSS and/or JS files to be dropped into the core instance to extend it's functions and looks. The following optional styles are available as add-ons, solo, or accompanied by necessary scripts.
 
+By default, _aside_, _dnimageonly_ and _splits_ add-ons are included and enabled.
+
 See [Optional CSS & JS add-ons](https://github.com/marko-36/spotlightframework/wiki/Optional-CSS-&-JS-add-ons)
