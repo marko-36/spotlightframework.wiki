@@ -25,7 +25,7 @@
 
 ## CSS logic
 ### Core CSS
-Essential styles are prefixed by underscore (`_`)
+Core styles and stylesheets are prefixed by underscore (`_`)
 
 Purpose of letters in CSS filenames: \
 `_a-*.css` ━ reserved for optional CSS for viewport widths < 1058px \
@@ -47,3 +47,9 @@ Add-ons are bundles of CSS and/or JS files to be dropped into the core instance 
 By default, _aside_, _dnimageonly_ and _splits_ add-ons are included and enabled.
 
 See [Optional CSS & JS add-ons](https://github.com/marko-36/spotlightframework/wiki/Optional-CSS-&-JS-add-ons)
+
+## CSS styles
+### Core CSS
+Core styles and stylesheets are prefixed by underscore (`_`)
+
+`.bordered` ━ Adds a 1px border to an element, typically an image
